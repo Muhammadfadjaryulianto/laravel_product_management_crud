@@ -46,7 +46,7 @@
                         </a>
 
                         <form action="{{ route('products.destroy', $product) }}" method="POST" class="inline-block"
-                              onsubmit="return confirm('Apakah Anda yakin ingin menghapus produk {{ $product->name }}?')">
+                              onsubmit="return confirm(@js('Apakah Anda yakin ingin menghapus produk '.$product->name.'?'))">
                             @csrf
                             @method('DELETE')
                             <button type="submit"
